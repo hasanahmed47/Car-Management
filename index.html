@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="container">
+    <div class="header">
+      <h1>🚗 Car Management System</h1>
+      <button id="mode-toggle">🌙 Dark Mode</button>
+    </div>
+
+    <div class="field">
+      <h2>Company Name</h2>
+      <input type="text" placeholder="Enter car company" id="company-name" />
+    </div>
+
+    <div class="field">
+      <h2>Vehicle Name</h2>
+      <input type="text" placeholder="Enter vehicle name" id="vehicle-name" />
+    </div>
+
+    <div class="field">
+      <h2>Color</h2>
+      <input type="text" placeholder="Enter color" id="color" />
+    </div>
+
+    <div class="field">
+      <h2>CC</h2>
+      <input type="text" placeholder="Enter engine CC" id="CC" />
+    </div>
+
+    <div class="field">
+      <h2>Year</h2>
+      <input type="text" placeholder="Enter model year" id="year" />
+    </div>
+
+    <div class="button-group">
+      <button onclick="add()">Add Car</button>
+      <button onclick="showallcars()">Show Cars</button>
+      <button onclick="clearall()">Clear Fields</button>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" id="search" placeholder="🔍 Search car by name or company..." onkeyup="searchCar()" />
+    </div>
+
+    <div id="display-area"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

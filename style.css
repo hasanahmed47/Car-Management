@@ -1,0 +1,234 @@
+/* === GLOBAL === */
+* {
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background: url('https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1920&q=80')
+    no-repeat center center/cover;
+  background-attachment: fixed;
+  backdrop-filter: blur(8px);
+  color: #222;
+  transition: background 0.6s ease-in-out;
+}
+
+
+body.dark {
+  background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=80')
+    no-repeat center center/cover;
+  background-attachment: fixed;
+  color: white;
+}
+
+#container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  width: 430px;
+  border-radius: 16px;
+  padding: 25px 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  color: white;
+  min-height: 600px;          
+  transition: min-height 0.4s ease;
+  overflow: hidden;
+}
+
+h1 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#mode-toggle {
+  border: none;
+  background: #1d2b64;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#mode-toggle:hover {
+  background: #0a1333;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+.field h2 {
+  font-size: 14px;
+  color: #eee;
+  margin-bottom: 5px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+input[type="text"]:focus {
+  border-color: #1d2b64;
+  box-shadow: 0 0 6px rgba(29, 43, 100, 0.4);
+}
+
+/* === BUTTONS === */
+.button-group {
+  text-align: center;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 6px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #1d2b64, #3f4c77);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #3f4c77, #1d2b64);
+  transform: scale(1.05);
+}
+
+/* === SEARCH BAR === */
+.search-bar {
+  margin-top: 20px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+#display-area {
+  margin-top: 25px;
+  overflow-x: auto;
+  transition: all 0.4s ease;
+  opacity: 1;
+}
+
+.fade-out {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.4s ease;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.8);
+  color: #111;
+}
+
+th {
+  background: linear-gradient(135deg, #1d2b64, #3f4c77);
+  color: white;
+}
+
+tr {
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateY(15px);
+}
+
+tr.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+tr:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.delete-btn {
+  background: #d9534f;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #c9302c;
+}
+
+body.dark {
+  background: linear-gradient(135deg, #000428, #004e92);
+  color: white;
+}
+
+body.dark #container {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+body.dark input, body.dark table {
+  background: #2a2a2a;
+  color: white;
+  border-color: #555;
+}
+
+body.dark th {
+  background: #004e92;
+}
+
+body.dark button {
+  background: linear-gradient(135deg, #004e92, #000428);
+}
+
+body.dark .delete-btn {
+  background: #c0392b;
+}
+
+@media (max-width: 480px) {
+  #container {
+    width: 90%;
+  }
+}
